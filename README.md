@@ -57,6 +57,8 @@ codex plugin add tinfu@tinfu
 
 ![角色卡：左邊是寫實戲曲公仔，右邊是星名、五行與長處用在哪裡](images/06-character-card.png)
 
+<img src="images/08-characters.png" alt="紫微斗數十四位主角：十四顆主星的戲曲公仔，各附星名與稱號" width="640">
+
 **分享角色**：角色卡上的「分享角色」會在瀏覽器內製作一張直身分享圖，有雜誌封面與收藏小卡兩款，圖上有你的名稱、主角稱號、三個標籤、「本色」與「相處之道」，不含任何出生資料。
 
 ![分享圖：雜誌封面款式](images/07-share.png)
