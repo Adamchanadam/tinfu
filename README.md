@@ -59,6 +59,19 @@ codex plugin add tinfu@tinfu
 
 <img src="images/08-characters.png" alt="紫微斗數十四位主角：十四顆主星的戲曲公仔，各附星名與稱號" width="640">
 
+<details>
+<summary>十四位主角逐一介紹</summary>
+<p>
+<img src="images/09-pair-01.png" alt="紫微：團隊的定海神針；天機：隨機應變的軍師" width="400">
+<img src="images/10-pair-02.png" alt="太陽：挺身而出的大度者；武曲：一錘定音實幹派" width="400">
+<img src="images/11-pair-03.png" alt="天同：氣氛的調和者；廉貞：不肯作罷的競逐者" width="400">
+<img src="images/12-pair-04.png" alt="天府：令人安心的大管家；太陰：溫文籌劃家" width="400">
+<img src="images/13-pair-05.png" alt="貪狼：觀人於微的多面手；巨門：追根究柢的提問者" width="400">
+<img src="images/14-pair-06.png" alt="天相：路見不平的把關人；天梁：主持公道的仲裁人" width="400">
+<img src="images/15-pair-07.png" alt="七殺：獨當一面的主將；破軍：開路先鋒" width="400">
+</p>
+</details>
+
 **分享角色**：角色卡上的「分享角色」會在瀏覽器內製作一張直身分享圖，有雜誌封面與收藏小卡兩款，圖上有你的名稱、主角稱號、三個標籤、「本色」與「相處之道」，不含任何出生資料。
 
 ![分享圖：雜誌封面款式](images/07-share.png)
