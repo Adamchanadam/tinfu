@@ -93,6 +93,15 @@ codex plugin add tinfu@tinfu
 - 明年想置業，應該怎樣準備？
 - 我的性格有甚麼長處，可以怎樣發揮？
 
+## 開發者分享：為甚麼做「天賦」
+
+Adam Chan 在 Podcast「嘆 AI 頻道」第 5 集，談到為甚麼做「天賦」：把人生旅程看作一套系統，像程式開發時的測試計劃，在每個新階段來臨之前，先設想可能出現的情況，逐一準備應對方法；命盤由程式計算，AI 只負責解釋，決定交回使用者手中。內容相同，分廣東話和台灣華語兩個版本，各約 12 分鐘；節目中的兩把聲音由 AI 合成。按封面即可在 YouTube 觀看。
+
+<table><tr>
+<td align="center"><a href="https://youtu.be/94f3OJATzU4"><img src="images/16-podcast-cantonese.jpg" alt="廣東話版封面：搞科技嘅人，點解會睇命盤？" width="360"></a><br><b>廣東話版</b><br>《搞科技嘅人，點解會睇命盤？》</td>
+<td align="center"><a href="https://youtu.be/q-ZdC_lpME8"><img src="images/17-podcast-taiwan.jpg" alt="台灣華語版封面：做科技的人，為什麼會看命盤？" width="360"></a><br><b>台灣華語版</b><br>《做科技的人，為什麼會看命盤？》</td>
+</tr></table>
+
 ## 序
 
 ### 初心
