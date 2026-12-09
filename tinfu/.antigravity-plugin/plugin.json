@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "tinfu",
   "displayName": "天賦 Tinfu",
-  "version": "1.0.8",
+  "version": "1.0.9",
   "description": "天賦（Tinfu）：紫微斗數插件（Antigravity 試驗性支援）：用真太陽時排盤，用廣東話或者台灣華語淺白解答自己嘅分析、今年同未來幾年；出生時間唔肯定就問舊事核對。命盤同紀錄存喺本機資料夾；對話內容會經 Google 處理。免費。",
   "author": { "name": "Adam Chan" },
   "homepage": "https://github.com/Adamchanadam/tinfu",

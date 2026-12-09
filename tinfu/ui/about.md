@@ -56,7 +56,7 @@
 Claude Code 和 Codex 都可以。第一次按「為我分析」時，先在「AI 設定」選擇其中一款，之後可以隨時更改。你亦可以在對話中提問：Claude Code 輸入 `/tinfu:ziwei`，Codex 輸入 `$tinfu:ziwei`。
 
 **可以在 Google Antigravity 使用嗎？**
-可以，屬試驗性支援，只限 Antigravity 的命令列工具 `agy`（Antigravity 只供 18 歲或以上人士使用）。在終端機執行 `agy plugin install https://github.com/Adamchanadam/tinfu/tree/main/tinfu` 即可安裝；日後再執行同一指令就會更新，資料會保留，更新後請開一個新的工作階段。在 Antigravity 中可輸入 `/tinfu:open` 或直接說「打開天賦介面」；在對話中提問可輸入 `/tinfu:ziwei`。介面內的「為我分析」仍需要這部電腦另外安裝並登入 Claude Code 或 Codex；沒有的話，可以直接在 Antigravity 對話中提問。請注意：在 Antigravity 中，對話內容（包括命盤資料和你的問題）會經 Google 處理，按其條款可能用於改進產品並由人員查看，你可以在 Antigravity 的設定中關閉這類用途；在 Antigravity 刪除對話後，電腦內的 `.gemini/antigravity-cli/brain` 資料夾仍可能留有紀錄；移除插件亦不會刪除「天賦」的資料，如要清除「天賦」在本機的資料，請先在「天賦」刪除資料，再移除插件；Antigravity 的對話及其留在電腦內的紀錄，須在 Antigravity 另行處理。
+可以，屬試驗性支援，只限 Antigravity 的命令列工具 `agy`（Antigravity 只供 18 歲或以上人士使用）。在終端機執行 `agy plugin install https://github.com/Adamchanadam/tinfu/tree/main/tinfu` 即可安裝；日後再執行同一指令就會更新，資料會保留，更新後請開一個新的工作階段。在 Antigravity 中可輸入 `/tinfu:open` 或直接說「打開天賦介面」；在對話中提問可輸入 `/tinfu:ziwei`。在 Antigravity 開啟的介面中，「為我分析」可以選用 Antigravity 作答（使用你在 Antigravity 選定的模型），也可以選用這部電腦上已登入的 Claude Code 或 Codex；以 Antigravity 作答時，每次分析都會在 Antigravity 留下一個對話紀錄。請注意：在 Antigravity 中，對話內容（包括命盤資料和你的問題）會經 Google 處理，按其條款可能用於改進產品並由人員查看，你可以在 Antigravity 的設定中關閉這類用途；在 Antigravity 刪除對話後，電腦內的 `.gemini/antigravity-cli/brain` 資料夾仍可能留有紀錄；移除插件亦不會刪除「天賦」的資料，如要清除「天賦」在本機的資料，請先在「天賦」刪除資料，再移除插件；Antigravity 的對話及其留在電腦內的紀錄，須在 Antigravity 另行處理。
 
 **要付費嗎？**
 「天賦」免費使用，所有功能都不需要授權碼。分析時會使用你自己的 AI 帳戶，用量計入你自己的方案。由第三次使用起，答案最後一行會出現支持「天賦」的邀請，每天最多一次；如果你覺得有所幫助，可以透過 [Ko-fi](https://ko-fi.com/adamchanadam) 捐助。
@@ -100,7 +100,7 @@ Claude Code 和 Codex 都可以。第一次按「為我分析」時，先在「A
 ### 五、資料與隱私
 
 **我的資料儲存在哪裡？會上傳嗎？**
-出生資料、問答紀錄和「我的準備」只儲存在你自己的電腦之中。你按「為我分析」或在對話中提問時，相關的命盤資料、命盤主人的稱呼和年齡、你的問題，以及你之前問答的內容和「我的準備」摘要（讓回答可以延續），會交由你自己所使用的 AI 服務（Codex 或 Claude Code）分析。「天賦」沒有任何網上伺服器，亦不收集任何資料。介面只接受你這部電腦的連線，網址附有只屬於你的配對碼。如果你同時在 Claude Code 和 Codex 使用「天賦」，兩邊的紀錄分開儲存，不會互通。在 Google Antigravity 使用時，紀錄同樣分開儲存；而且你在 Antigravity 對話中的內容（包括命盤資料和你的問題）會經 Google 處理，詳見上文「可以在 Google Antigravity 使用嗎？」。
+出生資料、問答紀錄和「我的準備」只儲存在你自己的電腦之中。你按「為我分析」或在對話中提問時，相關的命盤資料、命盤主人的稱呼和年齡、你的問題，以及你之前問答的內容和「我的準備」摘要（讓回答可以延續），會交由你自己所使用的 AI 服務（Codex、Claude Code 或 Antigravity）分析。「天賦」沒有任何網上伺服器，亦不收集任何資料。介面只接受你這部電腦的連線，網址附有只屬於你的配對碼。如果你同時在 Claude Code 和 Codex 使用「天賦」，兩邊的紀錄分開儲存，不會互通。在 Google Antigravity 使用時，紀錄同樣分開儲存；而且你在 Antigravity 對話中的內容（包括命盤資料和你的問題）會經 Google 處理，詳見上文「可以在 Google Antigravity 使用嗎？」。
 
 **可以把資料帶到其他 AI 繼續討論嗎？**
 可以。在「管理已儲存的資料」中按「匯出成檔案」或「複製全文」，就可以把出生資料、命盤、問過的問答、「我的準備」和重點整理成一份完整文件，交給其他 AI 繼續討論。從介面下載的檔案存放在「天賦」以外，之後在「天賦」刪除資料不會刪除它；在對話中請 AI 匯出的檔案則存放在「天賦」的資料夾內，刪除該人物或全部資料時會一併刪除。
