@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "ziwei-local": {
+      "command": "node",
+      "args": ["${PLUGIN_ROOT}/mcp/server.js"],
+      "env": { "ZIWEI_DATA_DIR": "${PLUGIN_DATA}", "ZIWEI_HOST": "antigravity" }
+    }
+  }
+}
